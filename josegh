@@ -1,0 +1,54 @@
+todo GH alternativa a op
+
+GRAN HERMANO
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTNhOWE4ODUtOTMzOC00Y2E1LWEyYmItN2I0MDY4NDNjMWZhXkEyXkFqcGc@._V1_.jpg" group-title="Gran Hermano", GRAN HERMANO 24/7
+http://mitvlatino.club:8080/live/Valverde/Valverde/b3062f38-50fe-45b8-8736-b5cf136f2585.m3u
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTNhOWE4ODUtOTMzOC00Y2E1LWEyYmItN2I0MDY4NDNjMWZhXkEyXkFqcGc@._V1_.jpg" group-title="Gran Hermano", GH CAM 1
+http://mitvlatino.club:8080/live/Valverde/Valverde/9fd2d172-ea23-4fb1-8619-1755a5b9cac6.m3u
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTNhOWE4ODUtOTMzOC00Y2E1LWEyYmItN2I0MDY4NDNjMWZhXkEyXkFqcGc@._V1_.jpg" group-title="Gran Hermano",GH CAM 2
+http://mitvlatino.club:8080/live/Valverde/Valverde/3538e53b-e48b-43e2-894f-46a4f5d27963.m3u
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTNhOWE4ODUtOTMzOC00Y2E1LWEyYmItN2I0MDY4NDNjMWZhXkEyXkFqcGc@._V1_.jpg" group-title="Gran Hermano",GH CAM 3
+http://mitvlatino.club:8080/live/Valverde/Valverde/db8dec68-fb81-40e3-84d5-77f6175ddcde.m3u
+
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BMTNhOWE4ODUtOTMzOC00Y2E1LWEyYmItN2I0MDY4NDNjMWZhXkEyXkFqcGc@._V1_.jpg" gruop-title="Gran Hermano",GH MULTICAM
+http://mitvlatino.club:8080/live/Valverde/Valverde/2722fb66-f03b-44de-8f81-e16775a88d61.m3u
+
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="GRAN HERMANO MULTICAMARA" tvg-logo="" group-title="Gran Hermano",GRAN HERMANO MULTICAMARA
+http://noatv-lat.org:8080//live/ClaudiaPatino/ClaudiaPatino/1516548.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="GRAN HERMANO ARGENTINA 24/7" tvg-logo="" group-title="Gran Hermano",GRAN HERMANO ARGENTINA 24/7
+http://noatv-lat.org:8080//live/ClaudiaPatino/ClaudiaPatino/1516318.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="GRAN HERMANO CAM 1" tvg-logo="" group-title="Gran Hermano",GRAN HERMANO CAM 1
+http://noatv-lat.org:8080//live/ClaudiaPatino/ClaudiaPatino/1516542.ts
+
+
+
+#EXTINF:-1 xui-id="903418" tvg-id="" tvg-name="GRAN HERMANO ARGENTINA" tvg-logo="https://elintransigente.com/wp-content/uploads/2024/01/Gran-Hermano.jpg" group-title="Gran Hermano",GRAN HERMANO ARGENTINA
+https://skynetmax.live:8443/play/OKDVih2SeFxc29gUK-fqopcnoeKCGmXpxyB7JkP3UfGZt7q6it2zfUj0q_586LW1
+
+#EXTINF:-1 xui-id="904253" tvg-id="" tvg-name="R | GRAN HERMANO ARGENTINA | 24 HS" tvg-logo="https://elintransigente.com/wp-content/uploads/2024/01/Gran-Hermano.jpg" group-title="Gran Hermano",R | GRAN HERMANO ARGENTINA | 24 HS
+https://skynetmax.live:8443/play/OKDVih2SeFxc29gUK-fqohcL4TvcNyMzcadJbdMTXNSAT2Cl-GFsfRZnVETVKcfG
+#EXTINF:-1 xui-id="904254" tvg-id="" tvg-name="R | GRAN HERMANO ARGENTINA | CAM 1" tvg-logo="https://elintransigente.com/wp-content/uploads/2024/01/Gran-Hermano.jpg" group-title="Gran Hermano",R | GRAN HERMANO ARGENTINA | CAM 1
+https://skynetmax.live:8443/play/OKDVih2SeFxc29gUK-fqolU7NYhy9_Vf1HtIyyJZX2L4tQi3IqqU4P5vkQQqXF6y
+#EXTINF:-1 xui-id="904255" tvg-id="" tvg-name="R | GRAN HERMANO ARGENTINA | CAM 2" tvg-logo="https://elintransigente.com/wp-content/uploads/2024/01/Gran-Hermano.jpg" group-title="Gran Hermano",R | GRAN HERMANO ARGENTINA | CAM 2
+https://skynetmax.live:8443/play/OKDVih2SeFxc29gUK-fqovY--yDays-jYITt66i5gk2pqhxb88ngbUuWdTDvtXU1
+#EXTINF:-1 xui-id="904256" tvg-id="" tvg-name="R | GRAN HERMANO ARGENTINA | CAM 3" tvg-logo="https://elintransigente.com/wp-content/uploads/2024/01/Gran-Hermano.jpg" group-title="Gran Hermano",R | GRAN HERMANO ARGENTINA | CAM 3
+https://skynetmax.live:8443/play/OKDVih2SeFxc29gUK-fqohdnuxYTw7ecDske21OG9nAGEJuXFrR2fjd32BBGYni2
+
+
+#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Multiamara" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="Gran Hermano",4R**|**Gran**Hermano**Multiamara
+http://infinitisurl.com:8080/nj6909orlando/GAh8xf453h97/584120
+#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**En**Vivo" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="Gran Hermano",4R**|**Gran**Hermano**En**Vivo
+http://infinitisurl.com:8080/nj6909orlando/GAh8xf453h97/584121
+#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Camara**3" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="Gran Hermano",4R**|**Gran**Hermano**Camara**3
+http://infinitisurl.com:8080/nj6909orlando/GAh8xf453h97/584122
+#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Camara**2" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="Gran Hermano",4R**|**Gran**Hermano**Camara**2
+http://infinitisurl.com:8080/nj6909orlando/GAh8xf453h97/584123
+#EXTINF:-1 tvg-id="" tvg-name="4R**|**Gran**Hermano**Camara**1" tvg-logo="https://yt3.googleusercontent.com/o-WQeVTqsqCVHZ-x1FOX7WlbBdJckReo3dKJJNFy5wyxS8PxeY6ryEteLtZo6v9QNoSq_L25Cf8=s900-c-k-c0x00ffffff-no-rj" group-title="Gran Hermano",4R**|**Gran**Hermano**Camara**1
+http://infinitisurl.com:8080/nj6909orlando/GAh8xf453h97/584124
+
